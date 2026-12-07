@@ -1,0 +1,17 @@
+node_modules/
+client/node_modules/
+client/dist/
+uploads/
+
+.env
+.env.*
+!.env.example
+client/.env
+client/.env.*
+!client/.env.example
+
+*.log
+npm-debug.log*
+coverage/
+.DS_Store
+Thumbs.db
